@@ -59,7 +59,7 @@ session_start();
 
   if(isset($_POST['login'])){
 
-    $username = $_POST['username'];
+    $username = $conn->real_escape_string($_POST['username']);
     $password = $_POST['password'];
 
     $password = md5($password);
